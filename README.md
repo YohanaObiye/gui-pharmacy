@@ -71,12 +71,3 @@ src/
 ├── ViewMedicine.java               
 └── PharmacyManagementSystem.java   
 
-## 👤 Author
-
-* **Neyza Maylanie Santosa** - *Developer*
-* **Sarah Nurhaliza** - *Developer*
-* **Naufalnadi** - *Developer*
-
----
-*This Project developed to fulfill the task of project Object Oriented Programming (OOP) - CEP CCIT FTUI 2025.*
-**Made with love by 2FSD2, CEP CCIT FTUI** ❤️🚀
